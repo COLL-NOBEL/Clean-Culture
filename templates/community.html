@@ -1,0 +1,80 @@
+{% extends 'base.html' %} {% block content %}
+<section class="page-header">
+    <span class="eyebrow">Community</span>
+    <h1>Share, learn, and uplift your quarter.</h1>
+    <p>
+        See how users earn points, share cleanup stories, and support one
+        another in the race to the cleanest quarter.
+    </p>
+</section>
+
+<section class="image-section">
+    <img
+        src="/static/images/community_scene.svg"
+        alt="Community members earning points and sharing stories"
+        class="section-image"
+    />
+</section>
+
+<section class="section">
+    <div class="card-grid">
+        <article class="content-card">
+            <img
+                src="/static/images/community.svg"
+                alt="Points icon"
+                class="card-icon"
+            />
+            <h2>Points for action</h2>
+            <p>
+                Earn points by reporting dumps, answering surveys, teaching
+                others, and taking part in cleanup drives.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/analytics.svg"
+                alt="Ranking icon"
+                class="card-icon"
+            />
+            <h2>Quarter ranking</h2>
+            <p>
+                Each quarter’s score is tracked privately by users’
+                contributions, with the cleanest quarter earning festival
+                hosting rights.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/shop.svg"
+                alt="Story icon"
+                class="card-icon"
+            />
+            <h2>Community stories</h2>
+            <p>
+                Share images and updates about waste management, cleanliness,
+                and cultural events without needing personal information.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section section-light">
+    <div class="section-copy">
+        <h2>Connected impact</h2>
+        <ul class="info-list">
+            <li>
+                <strong>Share good actions:</strong> post cleanups, lessons, and
+                data for your community.
+            </li>
+            <li>
+                <strong>Protect privacy:</strong> no personal details are
+                required to participate.
+            </li>
+            <li>
+                <strong>Support operations:</strong> your reports help recycling
+                agencies work faster and safer.
+            </li>
+        </ul>
+    </div>
+</section>
+{% endblock %}

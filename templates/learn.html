@@ -1,0 +1,80 @@
+{% extends 'base.html' %} {% block content %}
+<section class="page-header">
+    <span class="eyebrow">Learn</span>
+    <h1>Waste wisdom for every community member.</h1>
+    <p>
+        Learn the habits that protect our neighborhoods, reduce pollution, and
+        create opportunities for rewards.
+    </p>
+</section>
+
+<section class="image-section">
+    <img
+        src="/static/images/recycling_guide.svg"
+        alt="Proper waste sorting and recycling guide"
+        class="section-image"
+    />
+</section>
+
+<section class="section">
+    <div class="card-grid">
+        <article class="content-card">
+            <img
+                src="/static/images/learn.svg"
+                alt="Recycle icon"
+                class="card-icon"
+            />
+            <h2>Recycle right</h2>
+            <p>
+                Separate papers, plastics, glass, and metals so collectors can
+                pick them up more efficiently. Report recycling points to help
+                partners plan better routes.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/shop.svg"
+                alt="Compost icon"
+                class="card-icon"
+            />
+            <h2>Compost & reuse</h2>
+            <p>
+                Turn food scraps and garden waste into compost. Reuse containers
+                and promote biodegradable products as greener alternatives.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/analytics.svg"
+                alt="Law icon"
+                class="card-icon"
+            />
+            <h2>Laws and penalties</h2>
+            <p>
+                Understand local waste rules, avoid illegal dumping, and support
+                community safety by keeping public spaces tidy.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section section-highlight">
+    <div class="section-copy">
+        <h2>How to dispose waste properly</h2>
+        <ul class="info-list">
+            <li>
+                <strong>Sort it first:</strong> separate organics, recyclables,
+                and trash before disposal.
+            </li>
+            <li>
+                <strong>Use official drop points:</strong> tell the platform
+                about dumpsites and connect with collection agencies.
+            </li>
+            <li>
+                <strong>Transform what you can:</strong> compost food waste,
+                reuse materials, and choose products that break down naturally.
+            </li>
+        </ul>
+    </div>
+</section>
+{% endblock %}

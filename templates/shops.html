@@ -1,0 +1,69 @@
+{% extends 'base.html' %} {% block content %}
+<section class="page-header">
+    <span class="eyebrow">Shops</span>
+    <h1>Discover green shops and eco-friendly goods.</h1>
+    <p>
+        Browse products, promotions, and alternatives that reduce waste and
+        reward sustainable living.
+    </p>
+</section>
+
+<section class="image-section">
+    <img
+        src="/static/images/shops_scene.svg"
+        alt="Eco-friendly shops with sustainable products"
+        class="section-image"
+    />
+</section>
+
+<section class="section">
+    <div class="card-grid">
+        <article class="content-card">
+            <img
+                src="/static/images/shop.svg"
+                alt="Biodegradable icon"
+                class="card-icon"
+            />
+            <h2>Biodegradable products</h2>
+            <p>
+                Find items made from natural materials that break down safely
+                and reduce plastic pollution.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/analytics.svg"
+                alt="Points icon"
+                class="card-icon"
+            />
+            <h2>Discounts for points</h2>
+            <p>
+                Redeem your cleanliness points for discounts on eco-friendly
+                goods and services across Cameroon.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/community.svg"
+                alt="Artisan icon"
+                class="card-icon"
+            />
+            <h2>Local artisans</h2>
+            <p>
+                Support local craft makers who use sustainable materials and
+                celebrate Cameroon’s culture.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section section-highlight">
+    <div class="section-copy">
+        <h2>Shop with purpose</h2>
+        <p>
+            Clean Culture rewards users who choose low-impact products and
+            support circular economy partners.
+        </p>
+    </div>
+</section>
+{% endblock %}

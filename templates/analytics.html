@@ -1,0 +1,153 @@
+{% extends 'base.html' %} {% block content %}
+<section class="page-header">
+    <span class="eyebrow">Analytics</span>
+    <h1>Cleanliness levels across Cameroon</h1>
+    <p>
+        Track community cleanliness scores, festival readiness, and how towns
+        compare as they work toward a cleaner future.
+    </p>
+</section>
+
+<section class="image-section">
+    <img
+        src="/static/images/chart_trends.svg"
+        alt="Quarterly cleanliness trends showing progress across regions"
+        class="section-image"
+    />
+</section>
+
+<section class="section">
+    <div class="card-grid">
+        <article class="content-card">
+            <h2>Healthier quarters</h2>
+            <p>
+                High cleanliness scores mean safer public spaces and stronger
+                cultural events.
+            </p>
+        </article>
+        <article class="content-card">
+            <h2>Collection efficiency</h2>
+            <p>
+                Recycling agencies use these reports to plan routes and reach
+                the dirtiest areas first.
+            </p>
+        </article>
+    </div>
+
+    <table class="status-table">
+        <thead>
+            <tr>
+                <th>Town</th>
+                <th>Cleanliness score</th>
+                <th>Performance</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Yaoundé</td>
+                <td>78 / 100</td>
+                <td>
+                    <div
+                        class="status-bar"
+                        style="
+                            width: 78%;
+                            background: linear-gradient(
+                                90deg,
+                                #2769ff 0%,
+                                #25b77f 100%
+                            );
+                        "
+                    >
+                        <span>78%</span>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Douala</td>
+                <td>64 / 100</td>
+                <td>
+                    <div
+                        class="status-bar"
+                        style="
+                            width: 64%;
+                            background: linear-gradient(
+                                90deg,
+                                #1e4fcc 0%,
+                                #25b77f 100%
+                            );
+                        "
+                    >
+                        <span>64%</span>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Bamenda</td>
+                <td>85 / 100</td>
+                <td>
+                    <div
+                        class="status-bar"
+                        style="
+                            width: 85%;
+                            background: linear-gradient(
+                                90deg,
+                                #25b77f 0%,
+                                #2769ff 100%
+                            );
+                        "
+                    >
+                        <span>85%</span>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Bafoussam</td>
+                <td>72 / 100</td>
+                <td>
+                    <div
+                        class="status-bar"
+                        style="
+                            width: 72%;
+                            background: linear-gradient(
+                                90deg,
+                                #2769ff 0%,
+                                #25b77f 100%
+                            );
+                        "
+                    >
+                        <span>72%</span>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Kribi</td>
+                <td>81 / 100</td>
+                <td>
+                    <div
+                        class="status-bar"
+                        style="
+                            width: 81%;
+                            background: linear-gradient(
+                                90deg,
+                                #25b77f 0%,
+                                #1e4fcc 100%
+                            );
+                        "
+                    >
+                        <span>81%</span>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="section-copy">
+        <h2>What the scores tell us</h2>
+        <p>
+            These sample values show how stronger cleanup activity and clear
+            recycling reporting push towns toward higher performance and more
+            exciting cultural events.
+        </p>
+    </div>
+</section>
+{% endblock %}

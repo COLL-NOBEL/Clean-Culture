@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Clean Culture</title>
+        <link rel="stylesheet" href="/static/styles.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header class="topbar">
+            <div class="container nav-container">
+                <a class="brand" href="/">Clean Culture</a>
+                <nav>
+                    <a href="/activities">Activities</a>
+                    <a href="/learn">Learn</a>
+                    <a href="/recycling">Recycling</a>
+                    <a href="/shops">Shops</a>
+                    <a href="/community">Community</a>
+                    <a href="/analytics" class="nav-analytics">
+                        <span class="nav-icon">📊</span>
+                        Analytics
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">{% block content %}{% endblock %}</main>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <div>
+                    <h3>Clean Culture</h3>
+                    <p>
+                        Uniting culture, cleanliness, and community action
+                        across Cameroon.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <a href="/activities">Activities</a>
+                    <a href="/learn">Learn</a>
+                    <a href="/community">Community</a>
+                    <a href="/analytics">Analytics</a>
+                </div>
+            </div>
+            <p class="footer-copy">
+                © 2026 Clean Culture. Built for a cleaner, cultural Cameroon.
+            </p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,28 @@
+<svg width="1000" height="500" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f0ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff5e8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="500" fill="url(#skyGrad)"/>
+  <path d="M0 400L50 380L100 390L150 370L200 385L250 375L300 388L350 378L400 390L450 370L500 385L550 375L600 388L650 378L700 390L750 375L800 385L850 370L900 380L950 370L1000 385V500H0Z" fill="#8B7355"/>
+  <circle cx="150" cy="100" r="50" fill="#FFD700" opacity="0.8"/>
+  <path d="M100 300L120 250L140 280L160 240L180 270L200 250L220 280L240 260L260 290" stroke="#333333" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M280 320L300 280L320 310L340 270L360 300L380 280L400 310" stroke="#333333" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M480 330L500 290L520 320L540 280L560 310L580 290L600 320" stroke="#333333" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="350" cy="350" rx="80" ry="40" fill="#9B7A5C" opacity="0.6"/>
+  <ellipse cx="680" cy="360" rx="100" ry="45" fill="#8B6F47" opacity="0.7"/>
+  <path d="M650 340L670 300L690 330L710 290L730 320L750 300L770 330" stroke="#333333" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <polygon points="450,150 480,150 465,180" fill="#FFB6C1" opacity="0.5"/>
+  <polygon points="750,200 790,200 770,240" fill="#FFB6C1" opacity="0.5"/>
+  <circle cx="250" cy="180" r="30" fill="#DC143C" opacity="0.3"/>
+  <circle cx="600" cy="200" r="25" fill="#DC143C" opacity="0.3"/>
+  <circle cx="850" cy="150" r="35" fill="#DC143C" opacity="0.3"/>
+  <g opacity="0.4">
+    <rect x="400" y="240" width="15" height="80" fill="#666666"/>
+    <rect x="430" y="250" width="15" height="70" fill="#666666"/>
+    <rect x="460" y="235" width="15" height="85" fill="#666666"/>
+  </g>
+  <text x="500" y="450" font-family="Arial" font-size="24" fill="#CC0000" text-anchor="middle" font-weight="bold">Illegal dumping site - Help report this!</text>
+</svg>

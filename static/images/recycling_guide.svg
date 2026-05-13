@@ -1,0 +1,32 @@
+<svg width="1000" height="500" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="recycleSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F1F8E9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="500" fill="url(#recycleSky)"/>
+  <circle cx="150" cy="120" r="70" fill="#FF6B6B" opacity="0.8"/>
+  <circle cx="500" cy="100" r="80" fill="#FFD700" opacity="0.8"/>
+  <circle cx="850" cy="130" r="70" fill="#4ECDC4" opacity="0.8"/>
+  <ellipse cx="500" cy="450" rx="450" ry="80" fill="#95C88E"/>
+  <g id="recycleSymbol1">
+    <circle cx="150" cy="300" r="60" fill="none" stroke="#25B77F" stroke-width="8"/>
+    <path d="M150 260L180 290M150 340L120 310M180 320L120 320" stroke="#25B77F" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g id="recycleSymbol2">
+    <circle cx="500" cy="300" r="60" fill="none" stroke="#2769FF" stroke-width="8"/>
+    <path d="M500 260L530 290M500 340L470 310M530 320L470 320" stroke="#2769FF" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g id="recycleSymbol3">
+    <circle cx="850" cy="300" r="60" fill="none" stroke="#1E4FCC" stroke-width="8"/>
+    <path d="M850 260L880 290M850 340L820 310M880 320L820 320" stroke="#1E4FCC" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect x="80" y="380" width="140" height="50" fill="#FFFFFF" stroke="#25B77F" stroke-width="3" rx="10"/>
+  <text x="150" y="415" font-family="Arial" font-size="16" fill="#25B77F" text-anchor="middle" font-weight="bold">Organics</text>
+  <rect x="430" y="380" width="140" height="50" fill="#FFFFFF" stroke="#2769FF" stroke-width="3" rx="10"/>
+  <text x="500" y="415" font-family="Arial" font-size="16" fill="#2769FF" text-anchor="middle" font-weight="bold">Plastics</text>
+  <rect x="780" y="380" width="140" height="50" fill="#FFFFFF" stroke="#1E4FCC" stroke-width="3" rx="10"/>
+  <text x="850" y="415" font-family="Arial" font-size="16" fill="#1E4FCC" text-anchor="middle" font-weight="bold">Glass</text>
+  <text x="500" y="50" font-family="Arial" font-size="32" fill="#25B77F" text-anchor="middle" font-weight="bold">Proper Recycling Starts Here</text>
+</svg>

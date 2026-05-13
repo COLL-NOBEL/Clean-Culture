@@ -1,0 +1,117 @@
+{% extends 'base.html' %} {% block content %}
+<section class="hero">
+    <div class="hero-copy">
+        <span class="eyebrow">Clean Culture</span>
+        <h1>Make Cameroon cleaner, more cultural, and more connected.</h1>
+        <p>
+            Discover community challenges, learn sustainable waste habits,
+            support local festivals, and earn rewards for actions that keep your
+            quarter clean.
+        </p>
+        <div class="hero-actions">
+            <a class="button button-primary" href="/community"
+                >Join the community</a
+            >
+            <a class="button button-secondary" href="/learn">Start learning</a>
+        </div>
+        <div class="hero-quicklinks">
+            <a class="quicklink" href="/analytics">
+                <img src="/static/images/analytics.svg" alt="Analytics icon" />
+                Cleanliness map
+            </a>
+            <a class="quicklink" href="/shops">
+                <img src="/static/images/shop.svg" alt="Shop icon" />
+                Eco shop rewards
+            </a>
+        </div>
+    </div>
+    <div class="hero-panel">
+        <img
+            src="/static/images/hero.svg"
+            alt="Community cleanup illustration"
+            class="hero-illustration"
+        />
+        <div class="panel-grid">
+            <article class="panel-card panel-highlight">
+                <img src="/static/images/community.svg" alt="Community icon" />
+                <h2>Quarter Points</h2>
+                <p>
+                    Earn points for cleanup work, reporting illegal dumps, and
+                    supporting recycling partners.
+                </p>
+            </article>
+            <article class="panel-card">
+                <img src="/static/images/sports.svg" alt="Festival icon" />
+                <h2>Eco Festivals</h2>
+                <p>
+                    Only the cleanest quarters host cultural festivals and win
+                    rewards from artists and partners.
+                </p>
+            </article>
+            <article class="panel-card">
+                <img src="/static/images/recycle.svg" alt="Recycle icon" />
+                <h2>Recycle & Reward</h2>
+                <p>
+                    Find collection services, green shops, and eco-friendly
+                    goods with exclusive offers.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="grid-section">
+    <article class="feature-card">
+        <img
+            src="/static/images/sports.svg"
+            alt="Sports icon"
+            class="card-icon"
+        />
+        <h2>Games & Culture</h2>
+        <p>
+            Showcase Ndorchi, Mbole dance, and community competitions that
+            celebrate Cameroonian heritage in a clean location.
+        </p>
+    </article>
+    <article class="feature-card">
+        <img
+            src="/static/images/learn.svg"
+            alt="Learn icon"
+            class="card-icon"
+        />
+        <h2>Waste Education</h2>
+        <p>
+            Learn proper disposal, recycling, composting, and penalties while
+            helping your quarter become festival-ready.
+        </p>
+    </article>
+    <article class="feature-card">
+        <img
+            src="/static/images/community.svg"
+            alt="Community icon"
+            class="card-icon"
+        />
+        <h2>Community Stories</h2>
+        <p>
+            Share cleanup efforts, inspire others, and see how every action adds
+            to your quarter’s score.
+        </p>
+    </article>
+</section>
+
+<section class="section section-light">
+    <div class="section-copy">
+        <h2>The mission</h2>
+        <p>
+            Inspired by Cameroon’s spiritual and cultural strength, Clean
+            Culture is a social platform designed to reward environmental action
+            and promote traditional activities in a clean setting.
+        </p>
+        <p>
+            When communities keep their quarters clean, they become eligible to
+            host cultural festivals, invite top artists, and receive special
+            prizes.
+        </p>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,45 @@
+<svg width="1000" height="500" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="festivalSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE4E1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFF0F5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="500" fill="url(#festivalSky)"/>
+  <circle cx="200" cy="80" r="50" fill="#FFD700" opacity="0.8"/>
+  <ellipse cx="500" cy="450" rx="500" ry="80" fill="#90EE90"/>
+  <polygon points="250,150 300,80 350,150" fill="#FF1493"/>
+  <polygon points="450,130 500,50 550,130" fill="#FF69B4"/>
+  <polygon points="650,140 700,60 750,140" fill="#FF1493"/>
+  <g id="dancer1">
+    <circle cx="150" cy="200" r="18" fill="#FFB6C1"/>
+    <rect x="138" y="225" width="24" height="35" fill="#FF1493" rx="4"/>
+    <rect x="130" y="260" width="11" height="30" fill="#8B4513"/>
+    <rect x="161" y="260" width="11" height="30" fill="#8B4513"/>
+    <path d="M130 230L110 250" stroke="#FFB6C1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M176 230L196 250" stroke="#FFB6C1" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="dancer2">
+    <circle cx="500" cy="180" r="20" fill="#F4A460"/>
+    <rect x="486" y="205" width="28" height="40" fill="#32CD32" rx="5"/>
+    <rect x="477" y="245" width="13" height="35" fill="#8B4513"/>
+    <rect x="510" y="245" width="13" height="35" fill="#8B4513"/>
+    <path d="M477 210L450 235" stroke="#F4A460" stroke-width="4" stroke-linecap="round"/>
+    <path d="M523 210L550 235" stroke="#F4A460" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="dancer3">
+    <circle cx="850" cy="195" r="19" fill="#FFB6C1"/>
+    <rect x="838" y="220" width="24" height="37" fill="#FF6347" rx="4"/>
+    <rect x="830" y="257" width="11" height="33" fill="#8B4513"/>
+    <rect x="861" y="257" width="11" height="33" fill="#8B4513"/>
+    <path d="M830 225L805 248" stroke="#FFB6C1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M876 225L901 248" stroke="#FFB6C1" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M200 220L180 280" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 220L220 280" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/>
+  <path d="M500 225L480 295" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/>
+  <path d="M500 225L520 295" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/>
+  <path d="M850 215L825 285" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/>
+  <path d="M850 215L875 285" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/>
+  <text x="500" y="50" font-family="Arial" font-size="32" fill="#FF1493" text-anchor="middle" font-weight="bold">Cultural Festival - Celebrate Together</text>
+</svg>

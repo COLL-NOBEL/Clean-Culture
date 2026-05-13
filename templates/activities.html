@@ -1,0 +1,82 @@
+{% extends 'base.html' %} {% block content %}
+<section class="page-header">
+    <span class="eyebrow">Activities</span>
+    <h1>Culture, sport, and community celebration.</h1>
+    <p>
+        Explore events that bring Cameroon together through traditional games,
+        music, and environmental pride.
+    </p>
+</section>
+
+<section class="image-section">
+    <img
+        src="/static/images/festival_scene.svg"
+        alt="Cultural festival celebration with dancing and music"
+        class="section-image"
+    />
+</section>
+
+<section class="section">
+    <div class="card-grid">
+        <article class="content-card">
+            <img
+                src="/static/images/sports.svg"
+                alt="Ndorchi icon"
+                class="card-icon"
+            />
+            <h2>Ndorchi tournaments</h2>
+            <p>
+                Invite local Ndorchi teams and federations to compete in clean
+                quarters. The game brings youth together while promoting respect
+                for public spaces.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/community.svg"
+                alt="Mbole icon"
+                class="card-icon"
+            />
+            <h2>Mbole music & dance</h2>
+            <p>
+                Celebrate Mbole and other traditional performances. Quarters
+                that keep their neighborhoods clean earn the chance to host
+                cultural showcase stages.
+            </p>
+        </article>
+        <article class="content-card">
+            <img
+                src="/static/images/recycle.svg"
+                alt="Clean challenge icon"
+                class="card-icon"
+            />
+            <h2>Street-clean challenge</h2>
+            <p>
+                Report litter hotspots, organize cleanup teams, and watch your
+                quarter climb the leaderboard for the next festival.
+            </p>
+        </article>
+    </div>
+</section>
+
+<section class="section section-highlight">
+    <div class="section-copy">
+        <h2>Why play?</h2>
+        <ul class="info-list">
+            <li>
+                <strong>Earn community points:</strong>
+                every cleanup and report adds to your quarter’s total.
+            </li>
+            <li>
+                <strong>Unlock events:</strong>
+                only clean quarters can host artists and local competitions.
+            </li>
+            <li>
+                <strong>Share stories:</strong>
+                celebrate cultural pride through safe, healthy festivals and
+                activities.
+            </li>
+        </ul>
+    </div>
+</section>
+{% endblock %}

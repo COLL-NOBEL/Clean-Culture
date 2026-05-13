@@ -1,0 +1,55 @@
+<svg width="1000" height="500" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="communityGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3F2FD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F3E5F5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="500" fill="url(#communityGrad)"/>
+  <circle cx="120" cy="100" r="55" fill="#FFD700" opacity="0.8"/>
+  <ellipse cx="500" cy="450" rx="500" ry="80" fill="#B19CD9" opacity="0.6"/>
+  <g id="group">
+    <g id="person-a">
+      <circle cx="200" cy="180" r="16" fill="#F4A460"/>
+      <rect x="190" y="200" width="20" height="35" fill="#4169E1" rx="3"/>
+      <rect x="184" y="235" width="10" height="28" fill="#8B4513"/>
+      <rect x="206" y="235" width="10" height="28" fill="#8B4513"/>
+      <path d="M184 205L168 220" stroke="#F4A460" stroke-width="3" stroke-linecap="round"/>
+      <path d="M216 205L232 220" stroke="#F4A460" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="person-b">
+      <circle cx="330" cy="200" r="18" fill="#F08080"/>
+      <rect x="318" y="223" width="24" height="38" fill="#228B22" rx="4"/>
+      <rect x="309" y="261" width="12" height="32" fill="#8B4513"/>
+      <rect x="339" y="261" width="12" height="32" fill="#8B4513"/>
+      <path d="M309 228L290 248" stroke="#F08080" stroke-width="3" stroke-linecap="round"/>
+      <path d="M351 228L370 248" stroke="#F08080" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="person-c">
+      <circle cx="470" cy="190" r="17" fill="#FFB6C1"/>
+      <rect x="459" y="212" width="22" height="36" fill="#FF69B4" rx="3"/>
+      <rect x="451" y="248" width="11" height="30" fill="#8B4513"/>
+      <rect x="480" y="248" width="11" height="30" fill="#8B4513"/>
+      <path d="M451 217L432 235" stroke="#FFB6C1" stroke-width="3" stroke-linecap="round"/>
+      <path d="M489 217L508 235" stroke="#FFB6C1" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="person-d">
+      <circle cx="600" cy="175" r="16" fill="#DEB887"/>
+      <rect x="590" y="196" width="20" height="34" fill="#FF6347" rx="3"/>
+      <rect x="584" y="230" width="10" height="27" fill="#8B4513"/>
+      <rect x="606" y="230" width="10" height="27" fill="#8B4513"/>
+      <path d="M584 201L568 215" stroke="#DEB887" stroke-width="3" stroke-linecap="round"/>
+      <path d="M616 201L632 215" stroke="#DEB887" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="100" y="320" width="140" height="80" fill="#FFFFFF" stroke="#2769FF" stroke-width="3" rx="12"/>
+  <text x="170" y="345" font-family="Arial" font-size="14" fill="#2769FF" text-anchor="middle" font-weight="bold">Earn</text>
+  <text x="170" y="365" font-family="Arial" font-size="12" fill="#556080" text-anchor="middle">Points</text>
+  <rect x="290" y="330" width="140" height="70" fill="#FFFFFF" stroke="#25B77F" stroke-width="3" rx="12"/>
+  <text x="360" y="355" font-family="Arial" font-size="14" fill="#25B77F" text-anchor="middle" font-weight="bold">Share</text>
+  <text x="360" y="375" font-family="Arial" font-size="12" fill="#556080" text-anchor="middle">Stories</text>
+  <rect x="480" y="320" width="140" height="80" fill="#FFFFFF" stroke="#1E4FCC" stroke-width="3" rx="12"/>
+  <text x="550" y="345" font-family="Arial" font-size="14" fill="#1E4FCC" text-anchor="middle" font-weight="bold">Connect</text>
+  <text x="550" y="365" font-family="Arial" font-size="12" fill="#556080" text-anchor="middle">Safely</text>
+  <text x="500" y="50" font-family="Arial" font-size="32" fill="#2769FF" text-anchor="middle" font-weight="bold">Join Your Community</text>
+</svg>
